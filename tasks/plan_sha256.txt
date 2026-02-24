@@ -1,0 +1,1 @@
+4df5419b6d3e9c93cafa04b55a3a79bfe1a6956d  /Users/jwlee/Documents/Codex20251115/LLM RAG LORA project/claw-empire-clean-20260224/.climpire-worktrees/fe96e92f/SPS_CRM_LOCAL_IMPLEMENTATION_REQUEST.md
